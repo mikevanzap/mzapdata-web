@@ -63,9 +63,9 @@ window.PORTFOLIO_CONFIG = {
       },
     },
     {
-      id: 'skalice-meteo',
+      id: 'skalicka-meteo',
       index: '02',
-      name: 'Skalice Meteo',
+      name: 'Skalička Meteo',
       category: 'app',
       year: '2026',
       status: { en: 'Web & Android', cs: 'Web & Android' },

@@ -8,7 +8,7 @@ Main product hub and interactive portfolio showcasing digital products, web appl
 ## Featured Projects
 
 1. **Garden Designer** (`garden.mzapdata.com`) — Browser-based interactive garden planner (PWA, Canvas, 1:100 printable layouts)
-2. **Skalice Meteo** (`weather.mzapdata.com`) — Personal weather station dashboard & Kotlin Android app
+2. **Skalička Meteo** (`weather.mzapdata.com`) — Personal weather station dashboard & Kotlin Android app
 3. **Edouard Camian's** (`edouard-camians.com`) — Lightweight custom PHP website & mobile PWA admin
 
 ## Managing Projects
