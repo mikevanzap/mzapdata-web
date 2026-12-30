@@ -1,25 +1,23 @@
-# ORBITAL — Produktové portfolio
+# MZAPDATA — Product Showcase (`mzapdata.com`)
 
-Jednoduchý, neosobní prezentační web pro vytvořené produkty, webové stránky, aplikace a open-source projekty na GitHubu.
+Main product hub and interactive portfolio showcasing digital products, web applications, and data tools by **Michal Zapletal**.
 
-## Koncept
+- **Live site:** https://mzapdata.com
+- **Zero-dependency static stack:** Pure HTML, CSS, and JavaScript (`<canvas>` orbital visualization + catalog grid + EN/CS i18n) — hosted directly on **GitHub Pages**.
 
-- **Jemný vesmír na pozadí**: Tlumené, nerušivé planety na nakloněných oběžných drahách v reálném čase (`<canvas>`), které doplňují atmosféru, aniž by odváděly pozornost od samotných projektů.
-- **Okamžitý přehled**: Levý index projektů je plně synchronizovaný s planetami — najetím se zvýrazní odpovídající planeta a kliknutím se otevře detail s přímými odkazy (web, aplikace, GitHub).
-- **Přepínač Orbity / Katalog**: Jedním kliknutím (nebo klávesou `G`) lze přepnout do čistého katalogového zobrazení v mřížce.
-- **Žádný build ani závislosti**: Čisté HTML, CSS a JavaScript — stačí otevřít `index.html` nebo nasadit na GitHub Pages.
+## Featured Projects
 
-## Jak upravit projekty
+1. **Garden Designer** (`garden.mzapdata.com`) — Browser-based interactive garden planner (PWA, Canvas, 1:100 printable layouts)
+2. **Skalice Meteo** (`weather.mzapdata.com`) — Personal weather station dashboard & Kotlin Android app
+3. **Edouard Camian's** (`edouard-camians.com`) — Lightweight custom PHP website & mobile PWA admin
 
-Veškerý obsah se spravuje v jediném souboru `projects.js`:
+## Managing Projects
 
-1. Změň název značky a popis v `PORTFOLIO_CONFIG.brand`.
-2. Přidej, uprav nebo odeber položky v poli `PORTFOLIO_CONFIG.projects`.
-3. Každý projekt může mít libovolný počet odkazů (`links`) — na jiný web, aplikaci, dokumentaci nebo GitHub repozitář.
+All projects, branding, and EN/CS copy live in a single file: `projects.js`.
 
-## Klávesové zkratky
+## Keyboard Shortcuts
 
-- `←` / `→` — přepínání mezi projekty
-- `Mezerník` — pozastavení / spuštění oběhu planet
-- `G` — přepnutí mezi režimem **Orbity** a **Katalog**
-- `Esc` — zavření detailu projektu
+- `←` / `→` — switch between projects
+- `Space` — pause / resume orbital motion
+- `G` — toggle **Orbits** / **Catalog** view
+- `Esc` — close project details
